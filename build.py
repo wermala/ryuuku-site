@@ -1,10 +1,10 @@
-"""Génère le site vitrine statique dans public/. Usage : python -I build.py
-Toutes les informations légales sont dans LEGAL : tant qu'un champ vaut None, le site affiche
-« à compléter » et deploy.sh refuse d'envoyer."""
+"""Génère le site vitrine statique dans docs/. Usage : python -I build.py
+Informations légales dans LEGAL : un champ à None n'est simplement pas affiché.
+Publication : commit + push sur main (GitHub Pages, dossier docs/, domaine ryuuku.ch)."""
 import html, pathlib, sys
 
 ROOT = pathlib.Path(__file__).parent
-OUT = ROOT / "public"
+OUT = ROOT / "docs"  # GitHub Pages : branche main, dossier /docs
 
 LEGAL = {
     "brand": "Ryuuku App",
@@ -13,7 +13,7 @@ LEGAL = {
     "ide": None,             # numéro IDE CHE-xxx.xxx.xxx (après inscription au RC)
     "email": "ryuuku.app@gmail.com",
     "phone": None,           # téléphone public (facultatif sur le site, exigé par Google)
-    "domain": None,          # ex. ryuuku.ch
+    "domain": "ryuuku.ch",
 }
 
 APPS = [
@@ -88,7 +88,7 @@ def page(lang):
     cards = "\n".join(f'''<article class="app"><img src="{up}img/{k}.png" alt="" width="56" height="56">
 <div><h3>{html.escape(n[lang] if isinstance(n, dict) else n)}</h3><p>{html.escape(d[lang])}</p><a href="{u}">{t["privacy"]}</a></div></article>''' for k, n, u, d in APPS)
     rows = [("legal_name", "legal_name"), ("address", "address"), ("ide", "ide")]
-    dl = "".join(f"<dt>{t[lab]}</dt><dd>{val(k, t)}</dd>" for k, lab in rows)
+    dl = "".join(f"<dt>{t[lab]}</dt><dd>{val(k, t)}</dd>" for k, lab in rows if LEGAL[k])
     dl += f'<dt>{t["email"]}</dt><dd><a href="mailto:{LEGAL["email"]}">{LEGAL["email"]}</a></dd>'
     if LEGAL["phone"]: dl += f'<dt>{t["phone"]}</dt><dd>{html.escape(LEGAL["phone"])}</dd>'
     princ = "".join(f"<li>{html.escape(x)}</li>" for x in t["p"])
@@ -100,10 +100,13 @@ def page(lang):
 <h1>{t["title"]}</h1><p class="lead">{html.escape(t["lead"])}</p>
 <h2>{t["apps"]}</h2><div class="grid">{cards}</div><p class="note">{t["beta"]}</p>
 <h2>{t["principles"]}</h2><ul class="p">{princ}</ul>
-<h2 id="contact">{t["contact"]} · {t["legal"]}</h2><dl>{dl}</dl>
+<h2 id="contact">{t["contact"] if not LEGAL["legal_name"] else t["contact"] + " · " + t["legal"]}</h2><dl>{dl}</dl>
 <div class="foot">© 2026 {html.escape(LEGAL["legal_name"] or LEGAL["brand"])}</div></main></body></html>
 '''
 
+(OUT / "img").mkdir(parents=True, exist_ok=True)
+(OUT / "CNAME").write_text(LEGAL["domain"] + "\n", encoding="utf-8")
+(OUT / ".nojekyll").write_text("", encoding="utf-8")
 for lang, t in T.items():
     d = OUT / t["dir"]; d.mkdir(parents=True, exist_ok=True)
     (d / "index.html").write_text(page(lang), encoding="utf-8")

@@ -1,4 +1,0 @@
-# Copier en deploy.conf. Valeurs : Infomaniak Manager > Hébergement > FTP / SSH.
-HOST=utilisateur@xxxxx.ftp.infomaniak.com
-REMOTE_DIR=sites/ryuuku.ch
-KEY=~/.ssh/infomaniak_ryuuku
