@@ -11,7 +11,7 @@ LEGAL = {
     "legal_name": None,      # nom légal exact du registre du commerce (ex. « Ryuuku App, Prénom Nom »)
     "address": None,         # adresse publique (rue, NPA localité), identique au D-U-N-S
     "ide": None,             # numéro IDE CHE-xxx.xxx.xxx (après inscription au RC)
-    "email": "ryuuku.app@gmail.com",
+    "email": "contact@ryuuku.ch",
     "phone": None,           # téléphone public (facultatif sur le site, exigé par Google)
     "domain": "ryuuku.ch",
 }
