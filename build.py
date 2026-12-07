@@ -37,6 +37,10 @@ APPS = [
         "fr": "Prenez soin de votre cercle. Carnet privé et chiffré, aucune donnée envoyée.",
         "de": "Pflegen Sie Ihren Kreis. Privates, verschlüsseltes Tagebuch, ohne Datenversand.",
         "en": "Take care of your circle. Private, encrypted notebook, no data ever sent."}),
+    ("tankli", "Tankli", "https://ryuuku.ch/tankli/", {
+        "fr": "Pleins et consommation de carburant : photo, phrase ou dictée. Sans compte.",
+        "de": "Tankfüllungen und Verbrauch: per Foto, Satz oder Diktat. Ohne Konto.",
+        "en": "Fuel fill-ups and consumption: by photo, sentence or voice. No account."}),
     ("obdninja", "OBD Ninja", "https://wermala.github.io/obdninja-privacy/", {
         "fr": "Diagnostic OBD-II clair et prudent : codes défauts expliqués, données moteur.",
         "de": "Klare, vorsichtige OBD-II-Diagnose: Fehlercodes erklärt, Motordaten.",
