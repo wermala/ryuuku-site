@@ -20,31 +20,38 @@ APPS = [
     ("menopause", "Méno·pause", "https://wermala.github.io/sereno-privacy/menopause/", {
         "fr": "Votre carnet de ménopause privé : symptômes, saignements, traitements. Chiffré.",
         "de": "Privates Wechseljahre-Tagebuch: Beschwerden, Blutungen, Behandlungen.",
-        "en": "Your private menopause journal: symptoms, bleeding, treatments. Encrypted."}),
-    ("factures", {"fr": "Sereno Factures", "de": "Sereno Rechnungen", "en": "Sereno Bills"}, "https://wermala.github.io/sereno-privacy/factures/", {
+        "en": "Your private menopause journal: symptoms, bleeding, treatments. Encrypted.",
+        "it": "Il tuo diario privato della menopausa: sintomi, sanguinamenti, terapie. Cifrato."}),
+    ("factures", {"fr": "Sereno Factures", "de": "Sereno Rechnungen", "it": "Sereno Fatture", "en": "Sereno Bills"}, "https://wermala.github.io/sereno-privacy/factures/", {
         "fr": "Factures à payer, QR-factures et rappels d'échéance, sur votre téléphone.",
         "de": "Offene Rechnungen, QR-Rechnungen und Fälligkeitserinnerungen auf Ihrem Telefon.",
-        "en": "Bills to pay, Swiss QR-bills and due-date reminders, on your phone."}),
+        "en": "Bills to pay, Swiss QR-bills and due-date reminders, on your phone.",
+        "it": "Fatture da pagare, QR-fatture e promemoria delle scadenze, sul tuo telefono."}),
     ("budget", "Sereno Budget", "https://wermala.github.io/sereno-privacy/budget/", {
         "fr": "Votre budget prévu et réel, chiffré sur votre téléphone, sans compte ni Internet.",
         "de": "Geplantes und tatsächliches Budget, verschlüsselt auf dem Handy, ohne Konto.",
-        "en": "Planned and actual budget, encrypted on your phone, no account, no Internet."}),
-    ("retraite", {"fr": "Sereno Retraite", "de": "Sereno Vorsorge", "en": "Sereno Retirement"}, "https://wermala.github.io/sereno-privacy/retraite/", {
+        "en": "Planned and actual budget, encrypted on your phone, no account, no Internet.",
+        "it": "Budget previsto ed effettivo, cifrato sul tuo telefono, senza account né Internet."}),
+    ("retraite", {"fr": "Sereno Retraite", "de": "Sereno Vorsorge", "it": "Sereno Previdenza", "en": "Sereno Retirement"}, "https://wermala.github.io/sereno-privacy/retraite/", {
         "fr": "Épargne, 3a, LPP et AVS : simulez votre retraite en Suisse, données chiffrées.",
         "de": "Sparen, 3a, BVG und AHV: Ihre Vorsorge in der Schweiz simulieren, verschlüsselt.",
-        "en": "Savings, 3a, pension fund and AHV: simulate your Swiss retirement, encrypted."}),
+        "en": "Savings, 3a, pension fund and AHV: simulate your Swiss retirement, encrypted.",
+        "it": "Risparmi, 3a, LPP e AVS: simula la tua pensione in Svizzera, dati cifrati."}),
     ("mycircle", "MyCircle", "https://wermala.github.io/mycircle-privacy/", {
         "fr": "Prenez soin de votre cercle. Carnet privé et chiffré, aucune donnée envoyée.",
         "de": "Pflegen Sie Ihren Kreis. Privates, verschlüsseltes Tagebuch, ohne Datenversand.",
-        "en": "Take care of your circle. Private, encrypted notebook, no data ever sent."}),
+        "en": "Take care of your circle. Private, encrypted notebook, no data ever sent.",
+        "it": "Prenditi cura della tua cerchia. Diario privato e cifrato, nessun dato inviato."}),
     ("tankli", "Tankli", "https://ryuuku.ch/tankli/", {
         "fr": "Pleins et consommation de carburant : photo, phrase ou dictée. Sans compte.",
         "de": "Tankfüllungen und Verbrauch: per Foto, Satz oder Diktat. Ohne Konto.",
-        "en": "Fuel fill-ups and consumption: by photo, sentence or voice. No account."}),
+        "en": "Fuel fill-ups and consumption: by photo, sentence or voice. No account.",
+        "it": "Rifornimenti e consumi di carburante: foto, frase o dettatura. Senza account."}),
     ("obdninja", "OBD Ninja", "https://wermala.github.io/obdninja-privacy/", {
         "fr": "Diagnostic OBD-II clair et prudent : codes défauts expliqués, données moteur.",
         "de": "Klare, vorsichtige OBD-II-Diagnose: Fehlercodes erklärt, Motordaten.",
-        "en": "Clear, careful OBD-II diagnostics: fault codes explained, engine data."}),
+        "en": "Clear, careful OBD-II diagnostics: fault codes explained, engine data.",
+        "it": "Diagnosi OBD-II chiara e prudente: codici di errore spiegati, dati del motore."}),
 ]
 
 T = {
@@ -66,6 +73,12 @@ T = {
                beta="In testing on Google Play.", principles="Our principles",
                p=["Your data stays on your device; we never receive it.", "No ads, no analytics.",
                   "Backup and export of your data always free.", "One-time purchases rather than subscriptions."]),
+    "it": dict(slogan="App semplici, affidabili e rispettose della tua privacy.", kicker="App utili per la vita di tutti i giorni", see="Vedi le app", dir="it/", title="App Android private", lead="App utili che lasciano i tuoi dati a te: cifrati sul tuo telefono, senza account, senza pubblicità, senza tracciamento.",
+               apps="Le nostre app", privacy="Privacy", contact="Contatto", legal="Note legali",
+               legal_name="Ragione sociale", address="Indirizzo", ide="IDI", email="E-mail", phone="Telefono", todo="da completare",
+               beta="In fase di test su Google Play.", principles="I nostri principi",
+               p=["I tuoi dati restano sul tuo dispositivo; noi non li riceviamo.", "Nessuna pubblicità né misurazione del pubblico.",
+                  "Backup ed esportazione dei tuoi dati sempre gratuiti.", "Acquisti una tantum invece di abbonamenti."]),
 }
 
 CSS = """:root{--navy:#0B1F3B;--blue:#0D6EFD;--blue-deep:#0860D8;--turq:#14C3A2;--sky:#E7F2FF;
