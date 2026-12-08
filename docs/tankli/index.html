@@ -21,17 +21,23 @@ a { color:var(--accent); }
 <main>
 <h1>Tankli</h1>
 <p class="meta">Politique de confidentialité · Privacy policy</p>
-<p class="meta">Responsable : <strong>Ryuuku App</strong>, Suisse — contact : <strong>contact@ryuuku.ch</strong><br>Dernière mise à jour : 7 décembre 2026</p>
+<p class="meta">Responsable : <strong>Ryuuku App</strong>, Suisse — contact : <strong>contact@ryuuku.ch</strong><br>Dernière mise à jour : 8 décembre 2026</p>
 <nav><a href="#fr">Français</a> · <a href="#en">English</a> · <a href="../">Ryuuku App</a></nav>
 
 <h2 id="fr" lang="fr">Français</h2>
 <div lang="fr">
 <h3>En bref</h3>
-<p>Tankli suit les pleins de carburant de vos véhicules. L'application <strong>n'a pas accès à Internet</strong> (aucune permission réseau) : son éditeur ne reçoit aucune de vos données. Ni compte, ni serveur, ni publicité, ni mesure d'audience.</p>
+<p>Tankli suit les pleins et les dépenses de vos véhicules. L'application <strong>fonctionne sans Internet</strong> ; seule la carte des stations télécharge des données publiques quand vous l'ouvrez. Son éditeur ne reçoit aucune de vos données. Ni compte, ni serveur de l'éditeur, ni publicité, ni mesure d'audience.</p>
 <h3>Données enregistrées sur votre appareil</h3>
-<p>Vos véhicules (marque, modèle, plaque facultative…) et vos pleins (date, kilométrage, litres, prix, station, commentaire) sont enregistrés uniquement sur votre téléphone, dans une base chiffrée dont la clé est protégée par le Keystore Android. Ils sont exclus des sauvegardes automatiques dans le cloud.</p>
+<p>Vos véhicules (marque, modèle, plaque facultative…), vos pleins (date, kilométrage, litres, prix, station, commentaire), vos dépenses et rappels d'entretien sont enregistrés uniquement sur votre téléphone, dans une base chiffrée dont la clé est protégée par le Keystore Android. Ils sont exclus des sauvegardes automatiques dans le cloud.</p>
 <h3>Photos</h3>
-<p>Quand vous photographiez un ticket, une colonne ou un compteur, la photo est prise par l'appareil photo de votre téléphone, ou choisie par vous dans la galerie. Tankli lit le texte <strong>sur le téléphone</strong>, puis efface sa copie. Aucune photo n'est envoyée ni conservée par Tankli.</p>
+<p>Quand vous photographiez un ticket, une colonne ou un compteur, la photo est prise par l'appareil photo de votre téléphone, ou choisie par vous dans la galerie. Tankli lit le texte <strong>sur le téléphone</strong>, puis efface sa copie. Les photos de factures que vous choisissez de joindre à une dépense sont gardées chiffrées sur le téléphone. Aucune photo n'est envoyée.</p>
+<h3>Carte des stations</h3>
+<p>L'écran « Stations » est le seul qui utilise Internet, et seulement quand vous l'ouvrez. Il télécharge des fichiers publics <strong>complets</strong>, sans envoyer votre position : prix des carburants en France (prix-carburants.gouv.fr), stations-service de Suisse et du Liechtenstein (OpenStreetMap, via le service Overpass), bornes de recharge suisses et leur disponibilité (Office fédéral de l'énergie, data.geo.admin.ch). Le fond de carte vient d'OpenFreeMap : comme pour toute carte en ligne, ce service reçoit les demandes des morceaux de carte affichés, donc la zone que vous regardez, avec l'adresse IP de votre connexion. Ces services reçoivent aussi le nom de l'application (« Tankli ») ; ils appliquent leurs propres règles.</p>
+<p><strong>Position :</strong> facultative et approximative. Elle est demandée seulement quand vous touchez « Ma position », utilisée sur le téléphone pour trier les stations proches, et jamais envoyée ni enregistrée. Tankli ne demande pas la position précise ni la position en arrière-plan.</p>
+<p><strong>Itinéraire :</strong> si vous le demandez, Tankli ouvre l'application de navigation choisie (Google Maps, Waze, navigateur…) avec les coordonnées de la station ; cette application applique ses propres règles.</p>
+<h3>Sauvegarde et notifications</h3>
+<p>La sauvegarde crée un fichier chiffré avec votre mot de passe, enregistré là où vous le choisissez ; Tankli ne connaît pas ce mot de passe. Les rappels d'entretien sont des notifications locales, calculées sur le téléphone.</p>
 <h3>Dictée</h3>
 <p>Le bouton micro ouvre la reconnaissance vocale de votre téléphone (souvent celle de Google), qui peut traiter votre voix selon ses propres règles. Tankli ne reçoit que le texte reconnu et n'a pas accès au micro.</p>
 <h3>Exports</h3>
@@ -42,8 +48,9 @@ a { color:var(--accent); }
 
 <h2 id="en" lang="en">English</h2>
 <div lang="en">
-<p>Tankli tracks your vehicles' fuel fill-ups. The app has <strong>no Internet access</strong> (no network permission): its publisher receives none of your data. No account, server, ads or analytics.</p>
-<p>Vehicles and fill-ups are stored only on your phone, in an encrypted database whose key is protected by the Android Keystore, and are excluded from automatic cloud backups. Photos of receipts, pumps or odometers are taken by your phone's camera app or picked by you, read on the phone, then deleted by Tankli. The microphone button opens your phone's speech recognition service (often Google's), which may process your voice under its own terms; Tankli only receives the recognised text and has no microphone access. CSV exports are unencrypted files saved where you choose.</p>
+<p>Tankli tracks your vehicles' fill-ups and expenses. The app <strong>works without the Internet</strong>; only the station map downloads public data when you open it. Its publisher receives none of your data. No account, no publisher server, no ads or analytics.</p>
+<p>Vehicles and fill-ups are stored only on your phone, in an encrypted database whose key is protected by the Android Keystore, and are excluded from automatic cloud backups. Photos of receipts, pumps or odometers are taken by your phone's camera app or picked by you, read on the phone, then deleted by Tankli; invoice photos you attach to an expense are kept encrypted on the phone. No photo is ever sent. The microphone button opens your phone's speech recognition service (often Google's), which may process your voice under its own terms; Tankli only receives the recognised text and has no microphone access. CSV exports are unencrypted files saved where you choose.</p>
+<p><strong>Station map:</strong> the only screen that uses the Internet, and only when you open it. It downloads <strong>whole</strong> public files without sending your location: French fuel prices (prix-carburants.gouv.fr), petrol stations in Switzerland and Liechtenstein (OpenStreetMap, via Overpass), Swiss charging stations and their availability (Swiss Federal Office of Energy, data.geo.admin.ch). The base map comes from OpenFreeMap, which, like any online map, receives requests for the map tiles shown, and so the area you are viewing and your connection's IP address. These services also receive the app name ("Tankli") and apply their own terms. Location is optional and approximate: requested only when you tap "My location", used on the phone to sort nearby stations, never sent or stored. Tankli never asks for precise or background location. Directions open the navigation app you choose with the station's coordinates. Backups are files encrypted with your password, saved where you choose; maintenance reminders are local notifications.</p>
 <p>You keep full control: export, edit or delete your data at any time, or uninstall the app. Questions: contact@ryuuku.ch.</p>
 </div>
 </main>
