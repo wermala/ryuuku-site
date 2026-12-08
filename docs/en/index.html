@@ -1,21 +1,45 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ryuuku App — Private Android apps</title><meta name="description" content="Useful apps that keep your data with you: encrypted on your phone, no account, no ads, no tracking.">
-<link rel="icon" href="../img/menopause.png"><style>:root{--bg:#f8f6f2;--fg:#1f1d1b;--muted:#625c55;--card:#fff;--line:#e4ded6;--accent:#8a3b2e}
-@media (prefers-color-scheme:dark){:root{--bg:#151413;--fg:#ece8e3;--muted:#a9a29a;--card:#1e1c1a;--line:#34302c;--accent:#e39a8a}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:920px;margin:0 auto;padding:28px 20px 64px}header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
-.brand{font-weight:700;font-size:1.25rem;text-decoration:none;color:var(--fg)}nav a{color:var(--muted);margin-left:12px;text-decoration:none}nav a[aria-current]{color:var(--fg);font-weight:600}
-h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;margin:48px 0 12px;max-width:20ch}.lead{color:var(--muted);max-width:60ch;margin:0 0 40px}
-h2{font-size:1.15rem;margin:48px 0 16px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
-.app{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;gap:14px;align-items:flex-start}
-.app img{width:56px;height:56px;border-radius:14px;flex:none}.app h3{margin:0 0 4px;font-size:1.02rem}.app p{margin:0 0 8px;color:var(--muted);font-size:.93rem}
-.app a,.foot a{color:var(--accent)}.note{color:var(--muted);font-size:.9rem}ul.p{padding-left:20px;color:var(--muted)}
-dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:0}dt{color:var(--muted)}dd{margin:0}.todo{color:var(--accent);font-style:italic}
-.foot{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}</style></head>
-<body><main><header><a class="brand" href="../en/">Ryuuku App</a><nav><a href="../" lang="fr">FR</a> <a href="../de/" lang="de">DE</a> <a href="../en/" lang="en" aria-current="page">EN</a></nav></header>
-<h1>Private Android apps</h1><p class="lead">Useful apps that keep your data with you: encrypted on your phone, no account, no ads, no tracking.</p>
-<h2>Our apps</h2><div class="grid"><article class="app"><img src="../img/menopause.png" alt="" width="56" height="56">
+<title>Ryuuku — Private Android apps</title><meta name="description" content="Useful apps that keep your data with you: encrypted on your phone, no account, no ads, no tracking.">
+<link rel="canonical" href="https://ryuuku.ch/en/"><link rel="alternate" hreflang="fr" href="https://ryuuku.ch/"><link rel="alternate" hreflang="de" href="https://ryuuku.ch/de/"><link rel="alternate" hreflang="en" href="https://ryuuku.ch/en/"><meta name="theme-color" content="#0B1F3B">
+<meta property="og:type" content="website"><meta property="og:url" content="https://ryuuku.ch/en/"><meta property="og:title" content="Ryuuku — Simple, reliable apps that respect your privacy.">
+<meta property="og:description" content="Useful apps that keep your data with you: encrypted on your phone, no account, no ads, no tracking."><meta property="og:image" content="https://ryuuku.ch/brand/og.png">
+<link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="icon" href="../brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../brand/apple-touch-icon.png"><style>:root{--navy:#0B1F3B;--blue:#0D6EFD;--blue-deep:#0860D8;--turq:#14C3A2;--sky:#E7F2FF;
+--bg:#F4F6F9;--card:#fff;--fg:#172B45;--head:#0B1F3B;--muted:#52627A;--line:#DCE5EF;--link:#0860D8;--shadow:0 8px 28px rgba(11,31,59,.08)}
+@media (prefers-color-scheme:dark){:root{--bg:#08162B;--card:#0F2544;--fg:#E6EEF9;--head:#fff;--muted:#A9BAD3;--line:#21406A;--link:#7FB4FF;--sky:#132E54;--shadow:none}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 Inter,"Segoe UI",Arial,sans-serif}
+a{color:var(--link)}a:focus-visible{outline:3px solid var(--turq);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}h1,h2,h3{color:var(--head)}
+header.wrap{padding:16px 20px}header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:8px;font-weight:750;font-size:1.45rem;letter-spacing:-.04em;text-decoration:none;color:var(--head)}
+nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+nav a{display:inline-block;min-width:44px;padding:9px 10px;text-align:center;border-radius:8px;color:var(--muted);text-decoration:none;font-size:.95rem;font-weight:500}
+nav a:hover{background:var(--sky);color:var(--head)}nav a[aria-current]{background:var(--sky);color:var(--head);font-weight:650}
+.hero{position:relative;overflow:hidden;border-radius:22px;padding:56px 44px 112px;background:linear-gradient(120deg,#0B1F3B 0%,#075A9B 58%,#0D6EFD 100%);color:#fff}
+.hero .deco{position:absolute;left:0;bottom:0;width:100%;height:clamp(84px,38%,220px);object-fit:cover;object-position:right bottom;pointer-events:none}
+.hero>div{position:relative}.kicker{display:flex;align-items:center;gap:10px;margin:0 0 14px;color:#CFE4FA;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.kicker svg{width:18px;height:18px;flex:none}.hero h1{color:#fff;font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.15;letter-spacing:-.02em;margin:0;max-width:20ch}
+.bar{width:72px;height:6px;border-radius:3px;background:var(--turq);margin:22px 0}.lead{color:#EAF4FF;max-width:56ch;margin:0 0 28px}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;background:#fff;color:#0B1F3B;font-weight:600;text-decoration:none}.btn:hover{background:#E7F2FF}
+h2{font-size:1.35rem;letter-spacing:-.01em;margin:56px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:16px}
+.app{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;gap:14px;align-items:flex-start;box-shadow:var(--shadow)}
+.app:hover{border-color:var(--blue)}.app img{width:60px;height:60px;border-radius:14px;flex:none}.app h3{margin:0 0 4px;font-size:1.05rem}
+.app p{margin:0 0 8px;color:var(--muted);font-size:.93rem}.app a{display:inline-block;padding:4px 0;font-size:.93rem;font-weight:500}
+.note{color:var(--muted);font-size:.9rem}
+ul.p{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px}
+ul.p li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+ul.p svg{display:block;width:28px;height:28px;margin-bottom:10px;fill:none;stroke:var(--link);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:0}dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}.todo{color:var(--link);font-style:italic}
+.foot{margin-top:56px;padding-top:20px;padding-bottom:32px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media (max-width:560px){.hero{padding:32px 22px 88px}}</style></head>
+<body><header class="wrap"><a class="brand" href="../en/"><img src="../brand/ryuuku-symbol.svg" alt="" width="40" height="40">Ryuuku</a>
+<nav><a href="#apps">Apps</a><a href="#contact">Contact</a><a href=".././" lang="fr">FR</a> <a href="../de/" lang="de">DE</a> <a href="../en/" lang="en" aria-current="page">EN</a></nav></header>
+<main class="wrap"><section class="hero"><img class="deco" src="../brand/hero.svg" alt=""><div>
+<p class="kicker">Useful apps for everyday life <svg viewBox="0 0 32 32" role="img" aria-label="CH"><rect width="32" height="32" rx="6" fill="#DA291C"/><path d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z" fill="#fff"/></svg></p><h1>Simple, reliable apps that respect your privacy.</h1><div class="bar"></div>
+<p class="lead">Useful apps that keep your data with you: encrypted on your phone, no account, no ads, no tracking.</p><a class="btn" href="#apps">See the apps</a></div></section>
+<h2 id="apps">Our apps</h2><div class="grid"><article class="app"><img src="../img/menopause.png" alt="" width="56" height="56">
 <div><h3>Méno·pause</h3><p>Your private menopause journal: symptoms, bleeding, treatments. Encrypted.</p><a href="https://wermala.github.io/sereno-privacy/menopause/">Privacy</a></div></article>
 <article class="app"><img src="../img/factures.png" alt="" width="56" height="56">
 <div><h3>Sereno Bills</h3><p>Bills to pay, Swiss QR-bills and due-date reminders, on your phone.</p><a href="https://wermala.github.io/sereno-privacy/factures/">Privacy</a></div></article>
@@ -29,6 +53,6 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:0}dt{c
 <div><h3>Tankli</h3><p>Fuel fill-ups and consumption: by photo, sentence or voice. No account.</p><a href="https://ryuuku.ch/tankli/">Privacy</a></div></article>
 <article class="app"><img src="../img/obdninja.png" alt="" width="56" height="56">
 <div><h3>OBD Ninja</h3><p>Clear, careful OBD-II diagnostics: fault codes explained, engine data.</p><a href="https://wermala.github.io/obdninja-privacy/">Privacy</a></div></article></div><p class="note">In testing on Google Play.</p>
-<h2>Our principles</h2><ul class="p"><li>Your data stays on your device; we never receive it.</li><li>No ads, no analytics.</li><li>Backup and export of your data always free.</li><li>One-time purchases rather than subscriptions.</li></ul>
-<h2 id="contact">Contact</h2><dl><dt>Email</dt><dd><a href="mailto:contact@ryuuku.ch">contact@ryuuku.ch</a></dd></dl>
-<div class="foot">© 2026 Ryuuku App</div></main></body></html>
+<h2>Our principles</h2><ul class="p"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 6v6c0 5-3.5 8-8 9-4.500-1-8-4-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.500-5"/></svg>Your data stays on your device; we never receive it.</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg>No ads, no analytics.</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Backup and export of your data always free.</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.500" cy="8.5" r="1.300"/></svg>One-time purchases rather than subscriptions.</li></ul>
+<h2 id="contact">Contact</h2><dl><dt>Email</dt><dd><a href="mailto:contact@ryuuku.ch">contact@ryuuku.ch</a></dd></dl></main>
+<footer class="foot wrap">© 2026 Ryuuku App</footer></body></html>
